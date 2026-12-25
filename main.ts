@@ -1,7 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-/* One cookable line: tare first in a warmed bowl, timed noodles and egg. */
-const line = "Whisk 2 tbsp soy-mirin tare and char-black garlic oil in a warmed bowl, add 350ml 3-hour pork-ginger broth, alkaline noodles boiled 90s, chashu, a 6½-minute jammy egg, scallions and nori, slurp now.";
-const out = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(out, { recursive: true });
-writeFileSync(join(out, "entry.txt"), line, "utf8");
+
+/* Torched-chashu tonkotsu: tare and black-garlic oil season the bowl, the torch is the trick. */
+const line =
+  "Simmer pork bones 4h into tonkotsu, ladle over shoyu-mirin tare and black-garlic oil, add noodles boiled 90 seconds, chashu, scallions and a six-minute egg, torching chashu so its fat beads broth.";
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), line, "utf8");

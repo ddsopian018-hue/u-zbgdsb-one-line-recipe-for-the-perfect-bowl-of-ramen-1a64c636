@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/ddsopian018-hue/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/ddsopian018-hue/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
-A one-line ramen recipe: tare and char-black garlic oil whisked in a warmed bowl, timed alkaline noodles and a jammy egg.
+Torched-Chashu Tonkotsu — one sentence, 200 characters or fewer, that gives a complete ramen recipe someone could cook tonight: a 4-hour pork-bone tonkotsu ladled over shoyu-mirin tare and black-garlic oil, noodles boiled 90 seconds, chashu, scallions and a six-minute egg, with the chashu torched so its fat beads the broth.
 
 ## Run it
 
